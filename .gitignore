@@ -1,0 +1,5 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+ngrok.log
+ngrok_api.json
